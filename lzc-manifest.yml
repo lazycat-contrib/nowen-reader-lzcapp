@@ -8,8 +8,8 @@ application:
 services:
   nowen-reader:
     # cropflre/nowen-reader:v1.0.0
-    # upstream: cropflre/nowen-reader:v1.3.0
-    image: registry.lazycat.cloud/czyt/cropflre/nowen-reader:376a4d2943e0737e
+    # upstream: cropflre/nowen-reader:v1.3.1
+    image: registry.lazycat.cloud/czyt/cropflre/nowen-reader:63a642a057392137
     environment:
       - GIN_MODE=release
       - DATABASE_URL=/data/nowen-reader.db
